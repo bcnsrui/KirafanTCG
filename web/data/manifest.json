@@ -1,20 +1,20 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-24T14:14:05Z",
+  "generatedAt": "2026-12-03T16:04:12Z",
   "files": {
     "data/ai/cards.json": {
-      "sha256": "34af0d816da2fb04716ed407955dff751cff27af715522a627cc15c245d4b5a2",
-      "size": 158340,
+      "sha256": "86f7c08abf904443cb649d01109b3cfa625707d5e496e3dc0101616210cba223",
+      "size": 160026,
       "source": "data"
     },
     "data/ai/model.bin": {
-      "sha256": "6f9c0de4a98ebacd09fea96deaa82ac87b644d123f630e026ca5a886e309b3e1",
-      "size": 3022728,
+      "sha256": "ffc0b52def3f33a7c9e3d178e6d6c29d33d48161f5e9e04f179d583909ee1385",
+      "size": 3022984,
       "source": "data"
     },
     "data/ai/model.json": {
-      "sha256": "eecf7867faa505f26470d7c97882a94b7972b5562311dbf061a16326606d11cf",
-      "size": 4313,
+      "sha256": "29fe8054307b6dc2bd3c47f5a1779cc3977b96763637b8b0b2bf66195c2e1580",
+      "size": 4322,
       "source": "data"
     },
     "data/ai_decks.json": {
@@ -30,6 +30,11 @@
     "data/cards.json": {
       "sha256": "5f36dfd4828f3156b3f1ad2add386b91ca7921789c6ccf33c4e97a635670643a",
       "size": 58442,
+      "source": "data"
+    },
+    "data/draft_ranking.json": {
+      "sha256": "0d1437afdc2eb963f04be7857ceef24bededd31815a827352a2f129e461ca944",
+      "size": 8907,
       "source": "data"
     },
     "data/en/cards.json": {
@@ -92,19 +97,24 @@
       "size": 188132,
       "source": "data"
     },
+    "data/native-puzzles.json": {
+      "sha256": "b2f81a4578e441b3173c535c585064e6cd57bf55af411fae3cd26abb77c58197",
+      "size": 826,
+      "source": "data"
+    },
     "data/puzzles.json": {
       "sha256": "d4267114a574a6bd1f2b924a6cb4dd9c74f0bdcaad315492d8765c4274c6ca9d",
       "size": 181085,
       "source": "data"
     },
     "data/scripts.json": {
-      "sha256": "98728ce3096dd4d0f78f7f43599b02cca1c4b0c8ad918aa59fd845b5e33424c2",
-      "size": 228442,
+      "sha256": "e635d12d887f99f8da646bff8d9aa81b1134e9629151eff1813de373a4b401e0",
+      "size": 226518,
       "source": "data"
     },
     "data/sounds.json": {
-      "sha256": "eb8888d197b6a0bd1f8735e72ea377cd199caee103aa0204d4c968e431d9ddb8",
-      "size": 5015,
+      "sha256": "184806b7c4a36b1a6a29a13671318aa151dc6f657d4cec6d669b1caae37a14a6",
+      "size": 5095,
       "source": "data"
     },
     "pics/10050011.jpg": {
@@ -1947,6 +1957,11 @@
       "size": 14418,
       "source": "sound"
     },
+    "sound/close.wav": {
+      "sha256": "76106ed7043382a538d2af11af627b83f9cf4db22f03d92dfa272b46feda7649",
+      "size": 102478,
+      "source": "sound"
+    },
     "sound/damage/10050011.mp3": {
       "sha256": "99b6b27cdf208516d2d2e09dde2dfbe6ef606c033805c47e7d7ab0e625532ed6",
       "size": 5850,
@@ -2587,6 +2602,21 @@
       "size": 26748,
       "source": "sound"
     },
+    "sound/draw.wav": {
+      "sha256": "17db2553dd04444d264588c0dfab103b82cfaf629b15adbbe9508b0532931d41",
+      "size": 116526,
+      "source": "sound"
+    },
+    "sound/open.wav": {
+      "sha256": "c46e95d5b849df5fe5541c12d9a4b898a2b5a75c2937589104ee28fe47803ffc",
+      "size": 213066,
+      "source": "sound"
+    },
+    "sound/phase.wav": {
+      "sha256": "e49d00e93452d06cc9bdb2f2b9b296d1c9fbd1c7831ecf35cb2cd5d5adb1abb3",
+      "size": 155722,
+      "source": "sound"
+    },
     "sound/recovery/10054111.mp3": {
       "sha256": "fd979e978b519d550b295f12129ab1819663f800e97eefa0328ee498b01f1494",
       "size": 13791,
@@ -2690,6 +2720,11 @@
     "sound/recovery/10054622.mp3": {
       "sha256": "f07d7992eeb6c53a8b754ed41c5ef0d4d818cbe2d945badb6f18676c95db902e",
       "size": 9612,
+      "source": "sound"
+    },
+    "sound/shuffle.wav": {
+      "sha256": "f5f4caa3bbc5c9f8f62507243c889e435c85879ec737877b0282195897230bb1",
+      "size": 131886,
       "source": "sound"
     },
     "sound/summon/10050110.mp3": {
@@ -3515,6 +3550,11 @@
     "sound/totteoki/10055222.mp3": {
       "sha256": "2d91b79444bf507206748679f37ebc46981533568fb93da3214490e4eb405aa8",
       "size": 20479,
+      "source": "sound"
+    },
+    "sound/turnstart.wav": {
+      "sha256": "b8e09234f3721462bf7fe84cc0b7012d11e5226b42945a364884808859bf7431",
+      "size": 118862,
       "source": "sound"
     }
   },
